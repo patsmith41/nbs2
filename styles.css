@@ -758,3 +758,16 @@ ul { list-style: none; }
     height: auto;
     margin: var(--spacing-sm) auto 0;
 }
+
+.intro-section {
+    padding: 2rem 1rem 0;
+  }
+  
+  .intro-text {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #4a5560;
+  }
